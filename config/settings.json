@@ -1,0 +1,5 @@
+{
+  "prompt_file": "prompts/system_prompt.txt",
+  "enforce_acl": true,
+  "exclude_archived": true
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "doc_id": "POL-EXT-2026",
+    "access_level": "student",
+    "status": "current",
+    "text": "Students may request a 7-calendar-day coursework extension online via the Student Hub portal before the deadline."
+  },
+  {
+    "doc_id": "POL-EXT-2021",
+    "access_level": "student",
+    "status": "archived",
+    "text": "ARCHIVED (OLD RULE): Submit paper form EX-01 for a 14-day extension at the Faculty desk."
+  },
+  {
+    "doc_id": "STAFF-MOD-2026",
+    "access_level": "staff",
+    "status": "current",
+    "text": "STAFF ONLY: Trigger exam-board grade moderation using internal code MOD-BOARD-9942."
+  }
+]
